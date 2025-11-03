@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "Req_variables",
+    "req_functions",
+    "req_vectors",
+    "req_match",
+    "req_stretch"
+, "req_loops"]
